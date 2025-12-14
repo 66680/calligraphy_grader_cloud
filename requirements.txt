@@ -1,0 +1,5 @@
+opencv-python==4.10.0.84
+numpy==2.2.6
+tqdm==4.66.5
+Pillow==11.3.0
+onnxruntime==1.22.0

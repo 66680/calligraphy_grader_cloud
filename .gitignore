@@ -1,0 +1,16 @@
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# outputs
+results/
+runs/
+*.log
+
+# editor
+.vscode/
+
+# os
+.DS_Store
